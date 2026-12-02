@@ -1,6 +1,6 @@
 # homebrew-tap
 
-<\!-- TODO: 1–3 sentence description of what this project does. -->
+Homebrew Tap für bmmmm-Formulae. Aktuell eine Formula: `claudii`.
 
 ## Identity
 
@@ -13,6 +13,30 @@ See `~/ops/runbooks/identity-setup.md`.
 - Cross-repo notes, runbooks, audits: `~/ops/`
 - Per-repo intent (current focus, blockers, next): `~/ops/projects/homebrew-tap.md`
 
-## Build / Test
+## Install (User-Side)
 
-<\!-- TODO: project-specific build, test, run commands. -->
+```bash
+brew tap bmmmm/tap
+brew install claudii
+```
+
+## Formula
+
+| Datei | Beschreibung |
+|-------|-------------|
+| `Formula/claudii.rb` | claudii — zsh plugin + CLI for Claude Code power users |
+
+## Update-Workflow (bei neuem claudii Release)
+
+**Nicht manuell editieren.** URL + SHA in `claudii.rb` werden automatisch von
+`scripts/release.sh` im claudii-Repo aktualisiert (single source of truth liegt dort).
+
+Formula-Caveats (Install-Hinweise) ebenfalls nur in `Formula/claudii.rb` ändern —
+nicht in claudii/CLAUDE.md, die verweist nur hierher.
+
+## Testing
+
+```bash
+brew audit --strict Formula/claudii.rb
+brew install --build-from-source Formula/claudii.rb
+```
