@@ -1,10 +1,10 @@
 class Claudii < Formula
   desc "Fast Claude Code aliases with live model status and session insights ♥"
   homepage "https://github.com/bmmmm/claudii"
-  url "https://github.com/bmmmm/claudii/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "f2091e0cf41bdb59ec9e8014e6fa65c1857fb12caff54609e970c201231d424d"
+  url "https://github.com/bmmmm/claudii/archive/refs/tags/v0.30.0.tar.gz"
+  sha256 "5a1afc3837d5ffde5ef7a5181068377597b5c9d81ea97be9cd6692440c7a4814"
   license "GPL-3.0-only"
-  version "0.29.0"
+  version "0.30.0"
 
   head "https://github.com/bmmmm/claudii.git", branch: "main"
 
