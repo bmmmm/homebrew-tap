@@ -4,14 +4,12 @@ Homebrew Tap für bmmmm-Formulae. Aktuell eine Formula: `claudii`.
 
 ## Identity
 
-This repo follows the Claude push convention. Commits authored as
-`Claude (homebrew-tap) <claude@local>`, pushed to Forgejo via HTTPS-with-token.
+Commits authored as `bmmmm <hi@brtsz.de>`, pushed to Forgejo via HTTPS-with-token.
 See `~/ops/runbooks/identity-setup.md`.
 
 ## Conventions
 
 - Cross-repo notes, runbooks, audits: `~/ops/`
-- Per-repo intent (current focus, blockers, next): `~/ops/projects/homebrew-tap.md`
 
 ## Install (User-Side)
 
